@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+body {
+    margin: 0;
+}
+
+.main-cont {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 35%;
+    background-color: #324537;
+    padding: 10px;
+}
+
+.head {
+    color: white;
+    font-family: "Roboto";
+}
+
+.nav-list {
+    list-style-type: none;
+    margin-right: 1rem;
+}
+
+.nav-item {
+    color: #c1c7c3;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #0e0f0f;
+    margin-top: 1rem;
+    border-radius: 8px;
+}
+
+.active {
+    border: 2px solid white;
+}
+
+.cont {
+    background-color: #aaadab;
+    height: 100vh;
+    width: 100%;
+    padding: 10px;
+    overflow: auto;
+}
+
+.header {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.profile-cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-pic {
+    width: 5rem;
+}
+
+.item-head {
+    font-size: large;
+    font-family: "Roboto";
+}
+
+.des {
+    color: green;
+    font-weight: bold;
+    font-size: xx-large;
+}
+
+.profile-name {
+    font-weight: bold;
+    font-size: large;
+    font-family: "Roboto";
+}
+
+.list {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.item {
+    text-align: center;
+    background-color: white;
+    border: 1px solid black;
+    padding: 9px;
+    width: 25%;
+    margin: 1rem;
+    border-radius: 8px;
+}
+
+.savings-des {
+    color: #e8d82a;
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+.spent-des {
+    color: red;
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+.category-des {
+    color: #717be3;
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+.table {
+    border: 2px solid black;
+    font-family: "Roboto";
+    background-color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.table-ele {
+    height: 100%;
+}
+
+.expense {
+    color: red;
+}
+
+.income {
+    color: green;
+}
+
+.row {
+    border: 1px solid black;
+}
+
+.breakdown {
+    background-color: white;
+    padding: 10px;
+    margin-left: 1rem;
+    width: 45%;
+}
+
+.footer {
+    display: flex;
+}
+
+.breakdown-head {
+    font-size: large;
+    font-family: "Roboto";
+}
+
+.breakdown-list {
+    list-style-type: none;
+}
+
+.breakdown-item {
+    font-family: "Roboto";
+}
+
+.name {
+    font-weight: bold;
+}
+
+.bar {
+    background-color: #76767a;
+    height: 10px;
+    width: 100%;
+    border-radius: 4px;
+}
+
+.food-bar {
+    background-color: red;
+    width: 55%;
+    height: 100%;
+    border-radius: 4px;
+}
+
+.transport-bar {
+    background-color: red;
+    width: 20%;
+    height: 100%;
+    border-radius: 4px;
+}
+
+.bills-bar {
+    background-color: red;
+    width: 25%;
+    height: 100%;
+    border-radius: 4px;
+}
